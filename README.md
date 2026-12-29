@@ -19,7 +19,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.ahmetyasingeldi.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-0f172a?style=flat-square&amp;logo=vercel&amp;logoColor=white"></a>
   <a href="https://jeorapor.com"><img alt="JeoRapor live application" src="https://img.shields.io/badge/JeoRapor-Live-0369a1?style=flat-square"></a>
 </p>
 
@@ -87,6 +86,6 @@ Currently implemented work includes account and team flows, PostgreSQL-backed re
 
 ## Connect
 
-The best place to learn more about my work is [ahmetyasingeldi.dev](https://www.ahmetyasingeldi.dev). I am open to thoughtful conversations about full-stack products, automation, developer tooling, and practical software systems.
+I am open to thoughtful conversations about full-stack products, automation, developer tooling, and practical software systems.
 
 <p align="right"><sub>Istanbul, Türkiye · Building things that remove repetitive work.</sub></p>
